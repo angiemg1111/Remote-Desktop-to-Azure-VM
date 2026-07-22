@@ -14,7 +14,7 @@
 
 ## Overview
 
-Before this project could begin, OSTicket needed a place to live — so the first step was standing up the underlying Azure infrastructure and confirming remote access to it.
+Before this project could begin, OSTicket needed a place to live — so the first step was setting up the underlying Azure infrastructure and confirming remote access to it.
 
 1. Starting point: an Azure subscription with OSTicket already installed on the target VM.
 
