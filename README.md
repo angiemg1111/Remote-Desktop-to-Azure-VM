@@ -11,7 +11,7 @@
 **Technologies/Services Used:** Azure Resource Groups, Azure Virtual Machines, Azure Virtual Network, Remote Desktop Connection
 
 
-**Why this matters:** Reliable remote desktop protocol is not only convinient but also allows more felxibility in the work place. It supports hybrid work models, allowing employees to alternate between in-office and remote work seamlessly while maintaining access to their resources. This increases productivity and allows workers to be more efficient throughout the day by also have the remote support when needed. 
+**Why this matters:** Reliable remote desktop protocol is not only convenient but also allows more flexibility in the work place. It supports hybrid work models, allowing employees to alternate between in-office and remote work seamlessly while maintaining access to their resources. This increases productivity and allows workers to be more efficient throughout the day by also having the remote support when needed. 
 
 ---
 
